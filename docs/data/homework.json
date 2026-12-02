@@ -1,7 +1,7 @@
 {
   "date": "Wednesday, December 02, 2026",
   "date_iso": "2026-12-02",
-  "last_updated": "02 Dec 2026, 02:52 PM IST",
+  "last_updated": "02 Dec 2026, 04:08 PM IST",
   "students": [
     {
       "key": "sreedyuti",
@@ -11,7 +11,64 @@
       "icon": "🎒",
       "avatar": "images/sreedyuti.jpg",
       "theme": "purple",
-      "entries": []
+      "entries": [
+        {
+          "subject": "BIOLOGY",
+          "type": "Classwork",
+          "teacher": "GAYATHRI DEVI R",
+          "topic": "Oral test",
+          "description": "Conducted oral test",
+          "created_at": "03:41 PM"
+        },
+        {
+          "subject": "BIOLOGY",
+          "type": "Homework",
+          "teacher": "GAYATHRI DEVI R",
+          "topic": "Oral test",
+          "description": "Read the chapter living creatures and their characteristics ( Text book)",
+          "created_at": "03:41 PM"
+        },
+        {
+          "subject": "BIOLOGY",
+          "type": "Homework",
+          "teacher": "SUBINA A K",
+          "topic": "Hindi R2",
+          "description": "CW- PT-2 revision अभ्यास कार्य पत्र-1 pg no. 65\nपाठ-9 अभ्यास कार्य।",
+          "created_at": "03:49 PM"
+        },
+        {
+          "subject": "INFORMATION & COMMUNICATION TECHNOLOGY",
+          "type": "Classwork",
+          "teacher": "MADHURIMA YERRAPRAGADA",
+          "topic": "CSS-Font and border properties",
+          "description": "Explained Text, Border, and Font properties in CSS with suitable examples and demonstrated their implementation through an HTML program",
+          "created_at": "03:53 PM"
+        },
+        {
+          "subject": "R1 - ENGLISH",
+          "type": "Classwork",
+          "teacher": "ANSHA HIBA K M",
+          "topic": "English",
+          "description": "CB exercises- The Story of the Anklet\nGrammar- Modal Verbs",
+          "created_at": "03:50 PM"
+        },
+        {
+          "subject": "SOCIAL SCIENCE",
+          "type": "Classwork",
+          "teacher": "UTKARSHA SRIVASTAVA",
+          "topic": "The Beginning of Indian Civilization",
+          "description": "Expalined the meaning of civilisation and  its main characteristics.",
+          "created_at": "02:59 PM"
+        },
+        {
+          "subject": "SOCIAL SCIENCE",
+          "type": "Homework",
+          "teacher": "UTKARSHA SRIVASTAVA",
+          "topic": "The Beginning of Indian Civilization",
+          "description": "Learn Chapter 1",
+          "created_at": "02:59 PM"
+        }
+      ]
     },
     {
       "key": "sreekriti",
@@ -39,12 +96,28 @@
           "created_at": "02:40 PM"
         },
         {
+          "subject": "EVS",
+          "type": "Homework",
+          "teacher": "RASHMI NOWLAKHA",
+          "topic": "Hindi R2",
+          "description": "Classwork- Period 1- Workbook, page number 61, 62 done\nPeriod 2- Workbook, page number 63, 64 done.\nHomework- Read page number 43 from textbook",
+          "created_at": "03:22 PM"
+        },
+        {
           "subject": "R1 - ENGLISH",
           "type": "Classwork",
           "teacher": "NAKSHENDRA SONTHALIA",
           "topic": "The Food we Eat",
           "description": "Completed wb Pg no 30-33",
           "created_at": "02:39 PM"
+        },
+        {
+          "subject": "R2 - TELUGU/HINDI",
+          "type": "Classwork",
+          "teacher": "VIJAYA KUMARI MEDAPATI",
+          "topic": "Telugu R2",
+          "description": "Textbook pg no:50, 51, and 52 done.",
+          "created_at": "03:00 PM"
         }
       ]
     }
