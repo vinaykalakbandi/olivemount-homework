@@ -1,7 +1,7 @@
 {
-  "date": "Tuesday, December 01, 2026",
-  "date_iso": "2026-12-01",
-  "last_updated": "01 Dec 2026, 08:13 AM IST",
+  "date": "Wednesday, December 02, 2026",
+  "date_iso": "2026-12-02",
+  "last_updated": "02 Dec 2026, 02:52 PM IST",
   "students": [
     {
       "key": "sreedyuti",
@@ -21,7 +21,32 @@
       "icon": "🎨",
       "avatar": "images/sreekriti.jpg",
       "theme": "pink",
-      "entries": []
+      "entries": [
+        {
+          "subject": "EVS",
+          "type": "Classwork",
+          "teacher": "NAKSHENDRA SONTHALIA",
+          "topic": "Animals around us",
+          "description": "Completed wb Pg no 27-29",
+          "created_at": "02:40 PM"
+        },
+        {
+          "subject": "EVS",
+          "type": "Homework",
+          "teacher": "NAKSHENDRA SONTHALIA",
+          "topic": "Animals around us",
+          "description": "Learn new words from Pg 22-24 for sliptest on monday.",
+          "created_at": "02:40 PM"
+        },
+        {
+          "subject": "R1 - ENGLISH",
+          "type": "Classwork",
+          "teacher": "NAKSHENDRA SONTHALIA",
+          "topic": "The Food we Eat",
+          "description": "Completed wb Pg no 30-33",
+          "created_at": "02:39 PM"
+        }
+      ]
     }
   ]
 }
