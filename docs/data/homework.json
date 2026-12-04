@@ -1,7 +1,7 @@
 {
-  "date": "Thursday, December 03, 2026",
-  "date_iso": "2026-12-03",
-  "last_updated": "03 Dec 2026, 08:40 PM IST",
+  "date": "Saturday, December 05, 2026",
+  "date_iso": "2026-12-05",
+  "last_updated": "05 Dec 2026, 01:22 AM IST",
   "students": [
     {
       "key": "sreedyuti",
@@ -11,56 +11,7 @@
       "icon": "🎒",
       "avatar": "images/sreedyuti.jpg",
       "theme": "purple",
-      "entries": [
-        {
-          "subject": "General",
-          "type": "Homework",
-          "teacher": "SUBINA A K",
-          "topic": "Hindi R2",
-          "description": "PT - 2 Revision ( व्याकरण - अविकारी, समास)",
-          "created_at": "04:36 PM"
-        },
-        {
-          "subject": "General",
-          "type": "Homework",
-          "teacher": "DAISY JAIRAJ",
-          "topic": "R3 HINDI",
-          "description": "CW - Practiced seen passage with pictures description sections (Orally)\nHW- Please write चित्र वर्णन in 8-10 lines (do not write in points, write paragraph)\nas explained in the class.",
-          "created_at": "06:09 PM"
-        },
-        {
-          "subject": "R1 - ENGLISH",
-          "type": "Classwork",
-          "teacher": "ANSHA HIBA K M",
-          "topic": "English",
-          "description": "Notes- Two Brothers and the Gold\nThe Story of the Anklet",
-          "created_at": "03:56 PM"
-        },
-        {
-          "subject": "R2 - TELUGU/HINDI",
-          "type": "Classwork",
-          "teacher": "MAHALINGAPPAGARI MADHAVI",
-          "topic": "R2 Telugu",
-          "description": "Explained workbook part lesson 8",
-          "created_at": "12:11 PM"
-        },
-        {
-          "subject": "SOCIAL SCIENCE",
-          "type": "Classwork",
-          "teacher": "UTKARSHA SRIVASTAVA",
-          "topic": "Map Work",
-          "description": "Map Work of two chapters was done in the class.\nNote\n: I am sharing the map for your reference. Please practise locating the places on the map at home.",
-          "created_at": "12:27 PM"
-        },
-        {
-          "subject": "SOCIAL SCIENCE",
-          "type": "Homework",
-          "teacher": "UTKARSHA SRIVASTAVA",
-          "topic": "Map Work",
-          "description": "Learn Chapter 2 (Very Short Answers and Short Answers)",
-          "created_at": "12:27 PM"
-        }
-      ]
+      "entries": []
     },
     {
       "key": "sreekriti",
@@ -70,64 +21,7 @@
       "icon": "🎨",
       "avatar": "images/sreekriti.jpg",
       "theme": "pink",
-      "entries": [
-        {
-          "subject": "EVS",
-          "type": "Classwork",
-          "teacher": "NAKSHENDRA SONTHALIA",
-          "topic": "",
-          "description": "Completed eb Pg no 29-34",
-          "created_at": "01:31 PM"
-        },
-        {
-          "subject": "EVS",
-          "type": "Homework",
-          "teacher": "NAKSHENDRA SONTHALIA",
-          "topic": "",
-          "description": "Kindly make the child learn these new words for the test on monday.",
-          "created_at": "01:31 PM"
-        },
-        {
-          "subject": "EVS",
-          "type": "Homework",
-          "teacher": "RASHMI NOWLAKHA",
-          "topic": "Hindi R2",
-          "description": "Classwork- Workbook page number 65, 66 done.\nHomework- Read page number 43 from textbook",
-          "created_at": "03:04 PM"
-        },
-        {
-          "subject": "R1 - ENGLISH",
-          "type": "Classwork",
-          "teacher": "NAKSHENDRA SONTHALIA",
-          "topic": "The Food we eat",
-          "description": "Completed wb Pg no 32-35",
-          "created_at": "01:30 PM"
-        },
-        {
-          "subject": "R1 - ENGLISH",
-          "type": "Homework",
-          "teacher": "NAKSHENDRA SONTHALIA",
-          "topic": "The Food we eat",
-          "description": "Kindly draw or paste given state food items in wb Pg no 34",
-          "created_at": "01:30 PM"
-        },
-        {
-          "subject": "R2 - TELUGU/HINDI",
-          "type": "Classwork",
-          "teacher": "VIJAYA KUMARI MEDAPATI",
-          "topic": "Telugu R2",
-          "description": "Workbook pg no: 46 done.",
-          "created_at": "04:38 PM"
-        },
-        {
-          "subject": "R3 - TELUGU/HINDI",
-          "type": "Classwork",
-          "teacher": "VIJAYA KUMARI MEDAPATI",
-          "topic": "Telugu R3",
-          "description": "Workbook pg no: 32, 33 done.",
-          "created_at": "04:40 PM"
-        }
-      ]
+      "entries": []
     }
   ]
 }
