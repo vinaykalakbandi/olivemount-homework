@@ -1,7 +1,7 @@
 {
   "date": "Tuesday, December 15, 2026",
   "date_iso": "2026-12-15",
-  "last_updated": "15 Dec 2026, 02:25 PM IST",
+  "last_updated": "15 Dec 2026, 03:27 PM IST",
   "students": [
     {
       "key": "sreedyuti",
@@ -19,6 +19,22 @@
           "topic": "Hindi R2",
           "description": "CW: Revision test ( विलोम, पर्यायवाची)\nPlease find the PT2 blueprint given below.\nकक्षा: 6\nविषय: हिंदी - R2 (Hindi - R2)\nखंड- क\n• अपठित गद्यांश: 7 अंक\nखंड- ख\n• व्याकरण\n1. पर्यायवाची - 1अंक\n2. विलोम - 1अंक\n3. समास -1अंक\n4. अविकारी -3 अंक\n5. कारक - 2 अंक\nखंड- ग\n• पठित गद्यांश: 5 अंक\n• प्रश्न-उत्तर : 3×2= 6 अंक\n• दीर्घ प्रश्न-उत्तर : 4 अंक\nखंड- घ\n• संवाद लेखन : 5 अंक\n• चित्र वर्णन: 5 अंक\nकुल अंक: 40 अंक",
           "created_at": "10:07 AM"
+        },
+        {
+          "subject": "R1 - ENGLISH",
+          "type": "Classwork",
+          "teacher": "ANSHA HIBA K M",
+          "topic": "Blueprint",
+          "description": "Final Revision- PT II\nPeriodic Test II- Examination 2026-2027 (Total- 40marks)\n*Section -A Reading 8M*\nPassage 1 - 8M\n*Section  -B Grammar &Writing 17marks*\n*Grammar*- 7M\nActive and Passive Voice\nPrepositions\nModals\nAdverbs\n*Writing*- 10M\nBiography\nLetter writing Informal\nLetter writing formal\nStory Writing\n*Section -D Literature and Supplementary -15M*\nReference to context - 2M\nReference to context- 2M\nShort Answers - 3x2=6M\nLong Answers (Any 1)- 1x5=5M",
+          "created_at": "02:57 PM"
+        },
+        {
+          "subject": "R1 - ENGLISH",
+          "type": "Homework",
+          "teacher": "ANSHA HIBA K M",
+          "topic": "",
+          "description": "Kindly encourage the students to complete the Google Form shared via WhatsApp.",
+          "created_at": "02:57 PM"
         },
         {
           "subject": "SOCIAL SCIENCE",
