@@ -1,7 +1,7 @@
 {
-  "date": "Thursday, December 17, 2026",
-  "date_iso": "2026-12-17",
-  "last_updated": "17 Dec 2026, 11:21 PM IST",
+  "date": "Friday, December 18, 2026",
+  "date_iso": "2026-12-18",
+  "last_updated": "18 Dec 2026, 10:24 PM IST",
   "students": [
     {
       "key": "sreedyuti",
@@ -13,52 +13,36 @@
       "theme": "purple",
       "entries": [
         {
-          "subject": "General",
+          "subject": "CHEMISTRY",
           "type": "Classwork",
-          "teacher": "SUBINA A K",
-          "topic": "Hindi R2",
-          "description": "CW: परीक्षा ( पठन व व्याख्या)\nPT- 2 Revision ( मौखिक)\nDear Students,\nPlease find the Google Form for Hindi R2 - PT-II for a quick revision.\nThese marks will be considered for Internal Assessment in Multiple Assessment.\nPlease attempt it sincerely. Link :\nhttps://forms.gle/g14Rena3wijkKGxQA",
-          "created_at": "10:32 AM"
+          "teacher": "GAYATHRI DEVI R",
+          "topic": "Revision",
+          "description": "Revised the chapters",
+          "created_at": "12:33 PM"
         },
         {
-          "subject": "PHYSICS",
-          "type": "Classwork",
-          "teacher": "HYMAVATHI TALLAPUDI",
-          "topic": "PHYSICS",
-          "description": "Graphs revised for the exam.",
-          "created_at": "02:19 PM"
+          "subject": "CHEMISTRY",
+          "type": "Homework",
+          "teacher": "GAYATHRI DEVI R",
+          "topic": "Revision",
+          "description": "Learn and read the text book and prepare for the exam. All the best.",
+          "created_at": "12:33 PM"
         },
         {
           "subject": "R1 - ENGLISH",
           "type": "Classwork",
           "teacher": "ANSHA HIBA K M",
           "topic": "English",
-          "description": "Orpheus - Notes",
+          "description": "Orpheus - Question and Answers",
           "created_at": "04:07 PM"
         },
         {
-          "subject": "R2 - TELUGU/HINDI",
-          "type": "Classwork",
-          "teacher": "MAHALINGAPPAGARI MADHAVI",
-          "topic": "R2 Telugu",
-          "description": "Gave oral practice for R2",
-          "created_at": "05:09 PM"
-        },
-        {
           "subject": "SOCIAL SCIENCE",
           "type": "Classwork",
           "teacher": "UTKARSHA SRIVASTAVA",
           "topic": "Revision",
-          "description": "Map slip test was conducted and revision was done in the class.",
-          "created_at": "10:48 AM"
-        },
-        {
-          "subject": "SOCIAL SCIENCE",
-          "type": "Homework",
-          "teacher": "UTKARSHA SRIVASTAVA",
-          "topic": "Revision",
-          "description": "",
-          "created_at": "10:48 AM"
+          "description": "Quiz was conducted.",
+          "created_at": "02:03 PM"
         }
       ]
     },
@@ -75,25 +59,25 @@
           "subject": "EVS",
           "type": "Classwork",
           "teacher": "NAKSHENDRA SONTHALIA",
-          "topic": "Revision",
-          "description": "Completed revision for tomorrow's EVS PT test.",
-          "created_at": "03:12 PM"
+          "topic": "Air and Water",
+          "description": "Completed wb Pg no 51-53",
+          "created_at": "11:33 AM"
         },
         {
-          "subject": "MATHEMATICS",
+          "subject": "R1 - ENGLISH",
           "type": "Classwork",
           "teacher": "NAKSHENDRA SONTHALIA",
-          "topic": "Utsav",
-          "description": "Completed wb Pg52, 54-55",
-          "created_at": "03:11 PM"
+          "topic": "Revision",
+          "description": "Picture comprehension revision done in notebook and completed oral  revision for test",
+          "created_at": "11:32 AM"
         },
         {
-          "subject": "R2 - TELUGU/HINDI",
-          "type": "Classwork",
-          "teacher": "VIJAYA KUMARI MEDAPATI",
-          "topic": "Telugu R2",
-          "description": "oral revision done .",
-          "created_at": "03:44 PM"
+          "subject": "R1 - ENGLISH",
+          "type": "Homework",
+          "teacher": "NAKSHENDRA SONTHALIA",
+          "topic": "Revision",
+          "description": "Practice well for English PT -II",
+          "created_at": "11:32 AM"
         }
       ]
     }
