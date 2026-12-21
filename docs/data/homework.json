@@ -1,7 +1,7 @@
 {
-  "date": "Friday, December 18, 2026",
-  "date_iso": "2026-12-18",
-  "last_updated": "18 Dec 2026, 11:16 PM IST",
+  "date": "Tuesday, December 22, 2026",
+  "date_iso": "2026-12-22",
+  "last_updated": "22 Dec 2026, 01:55 AM IST",
   "students": [
     {
       "key": "sreedyuti",
@@ -11,40 +11,7 @@
       "icon": "🎒",
       "avatar": "images/sreedyuti.jpg",
       "theme": "purple",
-      "entries": [
-        {
-          "subject": "CHEMISTRY",
-          "type": "Classwork",
-          "teacher": "GAYATHRI DEVI R",
-          "topic": "Revision",
-          "description": "Revised the chapters",
-          "created_at": "12:33 PM"
-        },
-        {
-          "subject": "CHEMISTRY",
-          "type": "Homework",
-          "teacher": "GAYATHRI DEVI R",
-          "topic": "Revision",
-          "description": "Learn and read the text book and prepare for the exam. All the best.",
-          "created_at": "12:33 PM"
-        },
-        {
-          "subject": "R1 - ENGLISH",
-          "type": "Classwork",
-          "teacher": "ANSHA HIBA K M",
-          "topic": "English",
-          "description": "Orpheus - Question and Answers",
-          "created_at": "04:07 PM"
-        },
-        {
-          "subject": "SOCIAL SCIENCE",
-          "type": "Classwork",
-          "teacher": "UTKARSHA SRIVASTAVA",
-          "topic": "Revision",
-          "description": "Quiz was conducted.",
-          "created_at": "02:03 PM"
-        }
-      ]
+      "entries": []
     },
     {
       "key": "sreekriti",
@@ -54,32 +21,7 @@
       "icon": "🎨",
       "avatar": "images/sreekriti.jpg",
       "theme": "pink",
-      "entries": [
-        {
-          "subject": "EVS",
-          "type": "Classwork",
-          "teacher": "NAKSHENDRA SONTHALIA",
-          "topic": "Air and Water",
-          "description": "Completed wb Pg no 51-53",
-          "created_at": "11:33 AM"
-        },
-        {
-          "subject": "R1 - ENGLISH",
-          "type": "Classwork",
-          "teacher": "NAKSHENDRA SONTHALIA",
-          "topic": "Revision",
-          "description": "Picture comprehension revision done in notebook and completed oral  revision for test",
-          "created_at": "11:32 AM"
-        },
-        {
-          "subject": "R1 - ENGLISH",
-          "type": "Homework",
-          "teacher": "NAKSHENDRA SONTHALIA",
-          "topic": "Revision",
-          "description": "Practice well for English PT -II",
-          "created_at": "11:32 AM"
-        }
-      ]
+      "entries": []
     }
   ]
 }
