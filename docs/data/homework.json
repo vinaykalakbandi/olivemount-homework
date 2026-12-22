@@ -1,7 +1,7 @@
 {
-  "date": "Tuesday, December 22, 2026",
-  "date_iso": "2026-12-22",
-  "last_updated": "22 Dec 2026, 11:43 PM IST",
+  "date": "Wednesday, December 23, 2026",
+  "date_iso": "2026-12-23",
+  "last_updated": "23 Dec 2026, 12:37 AM IST",
   "students": [
     {
       "key": "sreedyuti",
@@ -11,40 +11,7 @@
       "icon": "🎒",
       "avatar": "images/sreedyuti.jpg",
       "theme": "purple",
-      "entries": [
-        {
-          "subject": "MATHEMATICS",
-          "type": "Homework",
-          "teacher": "PAVANI P",
-          "topic": "MATH",
-          "description": "Math Activity:Mandala Art\nAs part of our Math Day celebrations, we will be conducting a Group Mandala Art Activity in class.\nPlease come prepared with all the required materials(instruments, colours, decorative items) and get ready to explore the beauty of mathematics through art!",
-          "created_at": "06:13 PM"
-        },
-        {
-          "subject": "PHYSICS",
-          "type": "Classwork",
-          "teacher": "HYMAVATHI TALLAPUDI",
-          "topic": "PHYSICS",
-          "description": "Poster making instructions given for the chapter Beyond Earth.",
-          "created_at": "03:14 PM"
-        },
-        {
-          "subject": "R1 - ENGLISH",
-          "type": "Classwork",
-          "teacher": "ANSHA HIBA K M",
-          "topic": "English",
-          "description": "PT- II Paper Distribution and Discussion",
-          "created_at": "02:33 PM"
-        },
-        {
-          "subject": "SOCIAL SCIENCE",
-          "type": "Classwork",
-          "teacher": "UTKARSHA SRIVASTAVA",
-          "topic": "The Beginning of Indian Civilization",
-          "description": "Students completed Long Answers, Source Based Answer.",
-          "created_at": "03:49 PM"
-        }
-      ]
+      "entries": []
     },
     {
       "key": "sreekriti",
@@ -54,32 +21,7 @@
       "icon": "🎨",
       "avatar": "images/sreekriti.jpg",
       "theme": "pink",
-      "entries": [
-        {
-          "subject": "INFORMATION & COMMUNICATION TECHNOLOGY",
-          "type": "Classwork",
-          "teacher": "VIMALA V",
-          "topic": "",
-          "description": "Ch-7 ScratchJr-My Coding Playground\nDiscussed and completed the textbook  activities-Also demonstrated lab learning bit from the textbook Pgn0-89 using\nhttps://codejr.org/\nan alternative to ScratchJr.",
-          "created_at": "04:00 PM"
-        },
-        {
-          "subject": "MATHEMATICS",
-          "type": "Classwork",
-          "teacher": "NAKSHENDRA SONTHALIA",
-          "topic": "Skip counting concept",
-          "description": "Completed wb pg no 48,53,57,58",
-          "created_at": "02:01 PM"
-        },
-        {
-          "subject": "MATHEMATICS",
-          "type": "Homework",
-          "teacher": "NAKSHENDRA SONTHALIA",
-          "topic": "Skip counting concept",
-          "description": "Complete wb bit 9 from pg 48(b) and pg 56 bit 15.\nSubmission date - monday-28/12",
-          "created_at": "02:01 PM"
-        }
-      ]
+      "entries": []
     }
   ]
 }
