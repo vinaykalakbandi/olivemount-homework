@@ -1,7 +1,7 @@
 {
   "date": "Wednesday, December 23, 2026",
   "date_iso": "2026-12-23",
-  "last_updated": "23 Dec 2026, 12:59 AM IST",
+  "last_updated": "23 Dec 2026, 11:40 PM IST",
   "students": [
     {
       "key": "sreedyuti",
@@ -11,7 +11,32 @@
       "icon": "🎒",
       "avatar": "images/sreedyuti.jpg",
       "theme": "purple",
-      "entries": []
+      "entries": [
+        {
+          "subject": "R1 - ENGLISH",
+          "type": "Classwork",
+          "teacher": "ANSHA HIBA K M",
+          "topic": "English",
+          "description": "Ls- Children at Work\nCB Exercises",
+          "created_at": "04:09 PM"
+        },
+        {
+          "subject": "SOCIAL SCIENCE",
+          "type": "Classwork",
+          "teacher": "UTKARSHA SRIVASTAVA",
+          "topic": "The Beginning of Indian Civilization",
+          "description": "Explained Water Management and What did the Harappans eat?\nShowed Answer Scripts",
+          "created_at": "01:30 PM"
+        },
+        {
+          "subject": "SOCIAL SCIENCE",
+          "type": "Homework",
+          "teacher": "UTKARSHA SRIVASTAVA",
+          "topic": "The Beginning of Indian Civilization",
+          "description": "Complete Page No. 48 of your workbook and read the Chapter.",
+          "created_at": "01:30 PM"
+        }
+      ]
     },
     {
       "key": "sreekriti",
@@ -21,7 +46,56 @@
       "icon": "🎨",
       "avatar": "images/sreekriti.jpg",
       "theme": "pink",
-      "entries": []
+      "entries": [
+        {
+          "subject": "EVS",
+          "type": "Homework",
+          "teacher": "NAKSHENDRA SONTHALIA",
+          "topic": "Air and water",
+          "description": "Roll no 1-15 should complete wb Pg no 49 activity 2\nRoll no 16-30 should complete wb Pg no 50 activity 3\nThis should e submitted on Monday as it is AIL it will carry 10 marks.",
+          "created_at": "11:25 AM"
+        },
+        {
+          "subject": "EVS",
+          "type": "Classwork",
+          "teacher": "RASHMI NOWLAKHA",
+          "topic": "Hindi R2",
+          "description": "Class work-\nPeriod 1-आ मात्रा वाले शब्द पढ़ाए गए।\nPeriod 2- आ मात्रा से संबंधित गतिविधि करवाई गई।\nHomework- Activity-  write the names and draw any 4 बिना मात्रा वाले शब्द in an A4 sheet.\n(\nSubmit till 28-12-26 it’s for 10 marks)",
+          "created_at": "12:36 PM"
+        },
+        {
+          "subject": "INFORMATION & COMMUNICATION TECHNOLOGY",
+          "type": "Classwork",
+          "teacher": "VIMALA V",
+          "topic": "Ch-7ScratchJr- My Coding Playground",
+          "description": "Students have completed the project from the textbook page number -89 using\nhttps://codejr.org/\n-\nJunior coding",
+          "created_at": "03:29 PM"
+        },
+        {
+          "subject": "INFORMATION & COMMUNICATION TECHNOLOGY",
+          "type": "Homework",
+          "teacher": "VIMALA V",
+          "topic": "Ch-7ScratchJr- My Coding Playground",
+          "description": "",
+          "created_at": "03:29 PM"
+        },
+        {
+          "subject": "MATHEMATICS",
+          "type": "Homework",
+          "teacher": "NAKSHENDRA SONTHALIA",
+          "topic": "Utsav",
+          "description": "Complete wb PG NO 48(B) AND 53",
+          "created_at": "11:23 AM"
+        },
+        {
+          "subject": "R1 - ENGLISH",
+          "type": "Classwork",
+          "teacher": "NAKSHENDRA SONTHALIA",
+          "topic": "Moral stories",
+          "description": "Completed ls-9 and 10 from the book my book of moral stories",
+          "created_at": "11:22 AM"
+        }
+      ]
     }
   ]
 }
